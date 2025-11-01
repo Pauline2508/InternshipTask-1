@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script>
+    function countOccurrences(arr) {
+  const counts = {};
+  for (let element of arr) {
+    counts[element] = counts[element] ? counts[element] + 1 : 1;
+  }
+  return counts;
+}
+const fruits = ['apple', 'banana', 'apple', 'orange', 'banana', 'apple'];
+const occurrences = countOccurrences(fruits);
+
+document.write("Array:", fruits);
+document.write("<br>Occurrences:", occurrences);
+
+for (const element in occurrences) {
+  document.write(element + " appears " + occurrences[element] + " time(s)<br>");
+}
+
+  </script>
+</head>
+<body>
+      <br><button><a href="Palindrome.html" target="_blank">Next Task</a></button>
+</body>
+</html>
